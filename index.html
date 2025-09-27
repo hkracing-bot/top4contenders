@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sha Tin Racing - Top 4 Contender Analysis</title>
+    <style>
+        /* --- General Styles & Mobile First --- */
+        :root {
+            --primary-color: #0a3d62;
+            --secondary-color: #ffffff;
+            --accent-color: #feca57;
+            --border-color: #e0e0e0;
+            --card-bg: #f8f9fa;
+            --shadow-color: rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            background-color: #f1f2f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: var(--secondary-color);
+            text-align: center;
+            padding: 25px 15px;
+            box-shadow: 0 2px 4px var(--shadow-color);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            color: var(--accent-color);
+            font-weight: 500;
+        }
+
+        /* --- Filter Controls --- */
+        .filter-container {
+            margin: 25px 0;
+            text-align: center;
+        }
+
+        .filter-container label {
+            font-weight: bold;
+            margin-right: 10px;
+            font-size: 1.1em;
+        }
+
+        #race-filter {
+            padding: 10px 15px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            font-size: 1em;
+            background-color: var(--secondary-color);
+            cursor: pointer;
+        }
+
+        /* --- Analysis Cards --- */
+        .analysis-grid {
+            display: grid;
+            grid-template-columns: 1fr; /* 1 column on mobile */
+            gap: 20px;
+        }
+
+        .contender-card {
+            background-color: var(--secondary-color);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px var(--shadow-color);
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        
+        .contender-card.hidden {
+            display: none;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 15px;
+            margin-bottom: 15px;
+        }
+
+        .card-header h2 {
+            margin: 0;
+            font-size: 1.4em;
+            color: var(--primary-color);
+        }
+        
+        .card-header .rank {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 5px;
+            font-size: 1.2em;
+        }
+
+        .card-meta {
+            font-size: 0.9em;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .card-meta span {
+            margin-right: 15px;
+        }
+
+        .card-rationale p {
+            margin: 0;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #777;
+        }
+
+        /* --- Responsive Design (Tablet and Desktop) --- */
+        @media (min-width: 768px) {
+            .analysis-grid {
+                grid-template-columns: repeat(2, 1fr); /* 2 columns on tablets */
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .analysis-grid {
+                grid-template-columns: repeat(4, 1fr); /* 4 columns on desktops */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sha Tin Racing Analysis</h1>
+        <p>AI-Powered Top 4 Contenders | 28 September 2025</p>
+    </header>
+
+    <main class="container">
+        <div class="filter-container">
+            <label for="race-filter">Filter by Race:</label>
+            <select id="race-filter">
+                <option value="all">All Races</option>
+                <option value="1">Race 1</option>
+                <option value="2">Race 2</option>
+                <option value="3">Race 3</option>
+                <option value="4">Race 4</option>
+                <option value="5">Race 5</option>
+                <option value="6">Race 6</option>
+                <option value="7">Race 7</option>
+                <option value="8">Race 8</option>
+                <option value="9">Race 9</option>
+                <option value="10">Race 10</option>
+                <option value="11">Race 11</option>
+            </select>
+        </div>
+
+        <div class="analysis-grid" id="analysis-container">
+            <!-- Race 1 Contenders -->
+            <div class="contender-card" data-race="1">
+                <div class="card-header">
+                    <h2>8. Speedy Smartie</h2>
+                    <span class="rank">1</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 1</span>
+                    <span><b>Horse No:</b> 8</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Comes into this with excellent recent form, including a win and two seconds. He is the top selection for the majority of tipsters and has drawn a favorable barrier (3). While his best form is on turf, he has placed on the AWT before and appears primed for a big run.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="1">
+                <div class="card-header">
+                    <h2>3. Yee Cheong Raider</h2>
+                    <span class="rank">2</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 1</span>
+                    <span><b>Horse No:</b> 3</span>
+                </div>
+                <div class="card-rationale">
+                    <p>The booking of champion jockey Zac Purton is a significant advantage. This is coupled with a strong recent second-place finish over this exact course and distance. From a good draw in gate 4, he is a major threat.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="1">
+                <div class="card-header">
+                    <h2>7. Cheer For South</h2>
+                    <span class="rank">3</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 1</span>
+                    <span><b>Horse No:</b> 7</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A proven performer on the all-weather track, with a win and two seconds from his last four starts on the surface. He is drawn to get a perfect run from barrier 2. If he can forgive his last start, his specialist ability makes him a strong contender.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="1">
+                <div class="card-header">
+                    <h2>12. Sonic Boom</h2>
+                    <span class="rank">4</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 1</span>
+                    <span><b>Horse No:</b> 12</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Benefits from the best possible draw in barrier 1. He is a previous AWT winner who showed good signs of returning to form with a closing third on the turf last time out.</p>
+                </div>
+            </div>
+
+            <!-- Race 2 Contenders -->
+            <div class="contender-card" data-race="2">
+                <div class="card-header">
+                    <h2>9. Lahore</h2>
+                    <span class="rank">1</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 2</span>
+                    <span><b>Horse No:</b> 9</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Secures the services of Zac Purton and has shown strong, consistent form in this class and distance. A favorable barrier in gate 5 should allow him to take up a prominent position. He is a leading selection among tipsters.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="2">
+                <div class="card-header">
+                    <h2>13. Mr Desira</h2>
+                    <span class="rank">2</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 2</span>
+                    <span><b>Horse No:</b> 13</span>
+                </div>
+                <div class="card-rationale">
+                    <p>While he only has one run under his belt, the booking of Hugh Bowman suggests this horse has untapped ability. He receives strong support from tipsters and is open to significant improvement.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="2">
+                <div class="card-header">
+                    <h2>8. Flowing Riches</h2>
+                    <span class="rank">3</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 2</span>
+                    <span><b>Horse No:</b> 8</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A lightly raced galloper who has shown clear promise in his three starts, including a last-start second. He appears to be on an upward trajectory and looks ready to challenge for a win.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="2">
+                <div class="card-header">
+                    <h2>7. Enjoy Golf</h2>
+                    <span class="rank">4</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 2</span>
+                    <span><b>Horse No:</b> 7</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Has consistently been competitive in this grade, with multiple second-place finishes to his name. Although drawn wide, his record suggests he has the class to be in the finish.</p>
+                </div>
+            </div>
+
+            <!-- Race 3 Contenders -->
+            <div class="contender-card" data-race="3">
+                <div class="card-header">
+                    <h2>3. Perfect Peach</h2>
+                    <span class="rank">1</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 3</span>
+                    <span><b>Horse No:</b> 3</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Was an impressive winner under the same jockey, Zac Purton, over this track and trip last time out. He has an ideal draw in barrier 3 to repeat the performance and is the clear standout.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="3">
+                <div class="card-header">
+                    <h2>8. Smashing Express</h2>
+                    <span class="rank">2</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 3</span>
+                    <span><b>Horse No:</b> 8</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A model of consistency, having finished in the top three in his last three starts. The booking of Hugh Bowman and an excellent draw in gate 2 make him a formidable opponent.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="3">
+                <div class="card-header">
+                    <h2>10. Family Fortune</h2>
+                    <span class="rank">3</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 3</span>
+                    <span><b>Horse No:</b> 10</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Ran a strong second over this course and distance last start and has been in good form. The wide barrier is a significant challenge, but his ability makes him a key player.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="3">
+                <div class="card-header">
+                    <h2>1. Celestial Harmony</h2>
+                    <span class="rank">4</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 3</span>
+                    <span><b>Horse No:</b> 1</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Takes a significant drop in class from Class 4 to Class 5. While his recent form is poor, this class relief combined with an inside barrier could see a sharp improvement.</p>
+                </div>
+            </div>
+
+            <!-- Race 4 Contenders -->
+            <div class="contender-card" data-race="4">
+                <div class="card-header">
+                    <h2>1. Fun N Fun Together</h2>
+                    <span class="rank">1</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 4</span>
+                    <span><b>Horse No:</b> 1</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A previous winner on this surface who gets the services of Zac Purton from a favorable gate. He is the popular pick among experts and looks poised for a big run despite the heavy weight.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="4">
+                <div class="card-header">
+                    <h2>10. Hinokami Kagura</h2>
+                    <span class="rank">2</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 4</span>
+                    <span><b>Horse No:</b> 10</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Comes into the race off a strong victory over this course and distance. He is clearly in form and must be respected as a major winning chance again.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="4">
+                <div class="card-header">
+                    <h2>8. Daily Trophy</h2>
+                    <span class="rank">3</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 4</span>
+                    <span><b>Horse No:</b> 8</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A reliable performer on the AWT, having finished second in his last two attempts under these conditions. His consistency makes him a must-include for multiples.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="4">
+                <div class="card-header">
+                    <h2>4. Sight Happy</h2>
+                    <span class="rank">4</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 4</span>
+                    <span><b>Horse No:</b> 4</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Another who loves the AWT, with third-place finishes in his last two runs here. The inside draw at barrier 2 gives him a significant advantage to run another bold race.</p>
+                </div>
+            </div>
+
+            <!-- Race 5 Contenders -->
+            <div class="contender-card" data-race="5">
+                <div class="card-header">
+                    <h2>4. Packing Phoenix</h2>
+                    <span class="rank">1</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 5</span>
+                    <span><b>Horse No:</b> 4</span>
+                </div>
+                <div class="card-rationale">
+                    <p>An unraced horse who has garnered exceptional support from tipsters, suggesting impressive trial performances. The combination of Zac Purton and trainer Francis Lui is elite, making him a fascinating and strong contender on debut.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="5">
+                <div class="card-header">
+                    <h2>2. Spicy Standard</h2>
+                    <span class="rank">2</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 5</span>
+                    <span><b>Horse No:</b> 2</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Looked like a horse with a future when winning his second career start. He comes from the powerful John Size yard and has drawn the ideal inside barrier.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="5">
+                <div class="card-header">
+                    <h2>6. Rising Phoenix</h2>
+                    <span class="rank">3</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 5</span>
+                    <span><b>Horse No:</b> 6</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Has been knocking on the door with second-place finishes in his last two outings. His consistency suggests a win is imminent, and he is a solid chance to be in the finish again.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="5">
+                <div class="card-header">
+                    <h2>8. Patch Of Time</h2>
+                    <span class="rank">4</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 5</span>
+                    <span><b>Horse No:</b> 8</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Showed good ability last season with a second and a third. He makes his debut for the Mark Newnham stable, and a change of environment could bring out the best in him.</p>
+                </div>
+            </div>
+
+            <!-- Race 6 Contenders -->
+            <div class="contender-card" data-race="6">
+                <div class="card-header">
+                    <h2>1. Blazing Wukong</h2>
+                    <span class="rank">1</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 6</span>
+                    <span><b>Horse No:</b> 1</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Created a huge impression when winning on debut and followed it up with a respectable fifth. He appears to be a horse with significant upside and is the leading choice for many experts.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="6">
+                <div class="card-header">
+                    <h2>3. Supreme Agility</h2>
+                    <span class="rank">2</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 6</span>
+                    <span><b>Horse No:</b> 3</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A reliable place-getter who rarely runs a bad race. From an excellent barrier with Karis Teetan in the saddle, he is poised to be right in the finish once again.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="6">
+                <div class="card-header">
+                    <h2>13. Colourful Winner</h2>
+                    <span class="rank">3</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 6</span>
+                    <span><b>Horse No:</b> 13</span>
+                </div>
+                <div class="card-rationale">
+                    <p>His form was excellent with three consecutive second-place finishes before a poor run last time. He gets in with a very light weight and is capable of bouncing back to his best.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="6">
+                <div class="card-header">
+                    <h2>4. The Auspicious</h2>
+                    <span class="rank">4</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 6</span>
+                    <span><b>Horse No:</b> 4</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Another incredibly consistent horse, having finished in the top three at his last three starts. The wide barrier is a concern, but his tenacity will take him a long way.</p>
+                </div>
+            </div>
+
+            <!-- Race 7 Contenders -->
+            <div class="contender-card" data-race="7">
+                <div class="card-header">
+                    <h2>4. Little Paradise</h2>
+                    <span class="rank">1</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 7</span>
+                    <span><b>Horse No:</b> 4</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A highly progressive four-year-old who has won two of his four starts and looks destined for higher grades. With Zac Purton retaining the ride, he is the clear top pick and a strong favourite among tipsters.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="7">
+                <div class="card-header">
+                    <h2>7. Ahren</h2>
+                    <span class="rank">2</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 7</span>
+                    <span><b>Horse No:</b> 7</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Has been remarkably consistent, never finishing further back than fourth in his four starts. He looks like the main danger to the favourite and will be fighting out the finish.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="7">
+                <div class="card-header">
+                    <h2>2. Bundle Of Charm</h2>
+                    <span class="rank">3</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 7</span>
+                    <span><b>Horse No:</b> 2</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A seasoned performer in this grade who consistently runs well. The combination of Hugh Bowman and an inside barrier gives him a great chance to be in the money.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="7">
+                <div class="card-header">
+                    <h2>12. Light Years Glory</h2>
+                    <span class="rank">4</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 7</span>
+                    <span><b>Horse No:</b> 12</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A lightly raced three-year-old who has shown immense promise with a win and a second from only two starts. He carries a light weight and could be anything.</p>
+                </div>
+            </div>
+
+            <!-- Race 8 Contenders -->
+            <div class="contender-card" data-race="8">
+                <div class="card-header">
+                    <h2>12. Light Years Charm</h2>
+                    <span class="rank">1</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 8</span>
+                    <span><b>Horse No:</b> 12</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Comes into this feature race in scintillating form, having won his last three starts. He gets in with a light weight, has the services of Zac Purton, and has drawn perfectly in barrier 2. He looks ready for the step up in class.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="8">
+                <div class="card-header">
+                    <h2>8. My Wish</h2>
+                    <span class="rank">2</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 8</span>
+                    <span><b>Horse No:</b> 8</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A top-class horse who has been very consistent against the best. He is drawn well and is highly regarded by tipsters, suggesting he is ready for a big first-up performance.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="8">
+                <div class="card-header">
+                    <h2>6. Packing Hermod</h2>
+                    <span class="rank">3</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 8</span>
+                    <span><b>Horse No:</b> 6</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A rapidly improving five-year-old from the powerful Francis Lui stable. He was a winner of two straight before a solid third last time and looks capable of measuring up to this level.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="8">
+                <div class="card-header">
+                    <h2>1. Happy Together</h2>
+                    <span class="rank">4</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 8</span>
+                    <span><b>Horse No:</b> 1</span>
+                </div>
+                <div class="card-rationale">
+                    <p>The class runner of the field, proven at the highest level. He has to concede weight to all his rivals, but his quality could see him overcome that challenge.</p>
+                </div>
+            </div>
+
+            <!-- Race 9 Contenders -->
+            <div class="contender-card" data-race="9">
+                <div class="card-header">
+                    <h2>2. Gorgeous Win</h2>
+                    <span class="rank">1</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 9</span>
+                    <span><b>Horse No:</b> 2</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A very honest sprinter who consistently performs at this level. With Hugh Bowman in the saddle and strong backing from tipsters, he looks set to run a bold race.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="9">
+                <div class="card-header">
+                    <h2>4. Dancing Code</h2>
+                    <span class="rank">2</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 9</span>
+                    <span><b>Horse No:</b> 4</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Comes off a stylish win and has the massive advantage of the inside barrier. He is in career-best form and looks ready to take the next step.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="9">
+                <div class="card-header">
+                    <h2>6. Tomodachi Kokoroe</h2>
+                    <span class="rank">3</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 9</span>
+                    <span><b>Horse No:</b> 6</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Rarely runs a bad race and put in a great effort to finish second last time out. His consistency makes him a reliable contender in a competitive race.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="9">
+                <div class="card-header">
+                    <h2>3. Kaholo Angel</h2>
+                    <span class="rank">4</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 9</span>
+                    <span><b>Horse No:</b> 3</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A genuine winning chance who has been in terrific form, winning three of his last five. He knows how to find the line and must be respected.</p>
+                </div>
+            </div>
+
+            <!-- Race 10 Contenders -->
+            <div class="contender-card" data-race="10">
+                <div class="card-header">
+                    <h2>14. Top Time</h2>
+                    <span class="rank">1</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 10</span>
+                    <span><b>Horse No:</b> 14</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Ticks a lot of boxes. He is in great form, has drawn the coveted inside barrier, and will carry the lightest weight. He is a strong consensus pick among tipsters.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="10">
+                <div class="card-header">
+                    <h2>7. South Star</h2>
+                    <span class="rank">2</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 10</span>
+                    <span><b>Horse No:</b> 7</span>
+                </div>
+                <div class="card-rationale">
+                    <p>While his last two runs have been below par, the booking of Zac Purton is a significant indicator of intent. He is a previous winner in this grade and can bounce back sharply.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="10">
+                <div class="card-header">
+                    <h2>3. Flying Fortress</h2>
+                    <span class="rank">3</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 10</span>
+                    <span><b>Horse No:</b> 3</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A last-start winner over this course and distance who is clearly at the top of his game. He must be considered a major threat to go back-to-back.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="10">
+                <div class="card-header">
+                    <h2>5. Armour War Eagle</h2>
+                    <span class="rank">4</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 10</span>
+                    <span><b>Horse No:</b> 5</span>
+                </div>
+                <div class="card-rationale">
+                    <p>An honest performer who has been very consistent, finishing second two starts back. He rarely runs a bad race and should be thereabouts again.</p>
+                </div>
+            </div>
+
+            <!-- Race 11 Contenders -->
+            <div class="contender-card" data-race="11">
+                <div class="card-header">
+                    <h2>5. Beauty Bolt</h2>
+                    <span class="rank">1</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 11</span>
+                    <span><b>Horse No:</b> 5</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A very exciting three-year-old who has won two of his three starts with ease. He looks to have a huge future, and with Zac Purton aboard, he is the standout bet of the day for many.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="11">
+                <div class="card-header">
+                    <h2>14. Fortune Boy</h2>
+                    <span class="rank">2</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 11</span>
+                    <span><b>Horse No:</b> 14</span>
+                </div>
+                <div class="card-rationale">
+                    <p>Comes into this race at the peak of his powers, having won his last two starts. He gets in with a light weight, and Karis Teetan should give him every chance to complete the hat-trick.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="11">
+                <div class="card-header">
+                    <h2>4. Yuen Long Elite</h2>
+                    <span class="rank">3</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 11</span>
+                    <span><b>Horse No:</b> 4</span>
+                </div>
+                <div class="card-rationale">
+                    <p>A consistent and tough performer who was a good winner last time out. The wide barrier makes his task more difficult, but he has the quality to overcome it.</p>
+                </div>
+            </div>
+            <div class="contender-card" data-race="11">
+                <div class="card-header">
+                    <h2>11. Flying Luck</h2>
+                    <span class="rank">4</span>
+                </div>
+                <div class="card-meta">
+                    <span><b>Race:</b> 11</span>
+                    <span><b>Horse No:</b> 11</span>
+                </div>
+                <div class="card-rationale">
+                    <p>An incredibly honest horse who ran a gallant second last start. He rarely finishes far from the action and is a solid contender for a place in the finish.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    
+    <footer>
+        <p>AI Analysis generated on 27 September 2025. For informational purposes only.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const filter = document.getElementById('race-filter');
+            const cards = document.querySelectorAll('.contender-card');
+
+            filter.addEventListener('change', function() {
+                const selectedRace = this.value;
+
+                cards.forEach(card => {
+                    if (selectedRace === 'all' || card.dataset.race === selectedRace) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
